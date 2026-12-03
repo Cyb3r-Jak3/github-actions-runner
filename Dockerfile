@@ -133,7 +133,7 @@ RUN ARCH=$([ "$TARGETARCH" = "arm64" ] && echo "arm64" || echo "x86_64") && \
   rm /tmp/goreleaser.tar.gz
 
 # renovate: datasource=github-releases depName=go-task/task
-ENV TASK_VERSION=3.54.0
+ENV TASK_VERSION=3.55.0
 RUN curl -sSL "https://github.com/go-task/task/releases/download/v${TASK_VERSION}/task_linux_${TARGETARCH}.tar.gz" -o task.tar.gz && \
   tar -xzf task.tar.gz task && \
   mv task /usr/local/bin/task && \
